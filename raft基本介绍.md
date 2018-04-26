@@ -2,5 +2,5 @@
 
 ## 2. replicated state machine architecture
 
-## raft consensus algorithm
+## 3. raft consensus algorithm
 
