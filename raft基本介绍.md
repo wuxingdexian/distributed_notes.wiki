@@ -13,7 +13,8 @@
 ### 3.1. 模型-角色
 * raft抽象了三个角色：leader、follower、candidate，三个角色的状态转换如下。
 ![三个角色](https://github.com/wuxingdexian/distributed_notes/blob/master/raft/roles.png)
-* raft和paxos算法都是基于西方的明主选举制度。
+* raft和paxos算法模型都是从西方民主政治选举借鉴而来，和其总统选举方式本质是一致的。其实
+
 ### 3.2.2 模型-任期（term）
 
 
