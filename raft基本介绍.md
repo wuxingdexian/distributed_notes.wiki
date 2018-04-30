@@ -6,7 +6,14 @@
 * 和zk、chubby一样，集群对外提供的服务是单写多读的模式。  
 （1）集群中leader统一负责外部的写入请求，然后同步写操作到follower，保证整个集群数据的唯一性、正确性。  
 （2）集群所有机器lead、follower都能对外提供读请求，增加集群可用性、吞吐量，提供一致性的数据访问。  
-* 因为所有的节点的日志都是相同顺序保存，那么不同节点根据日志计算出来的最终结果是一致的，而leader对外必须永远保存最新的state machine。
+* 因为所有的节点的日志都是相同顺序保存，那么不同节点根据日志计算出来的最终结果是一致的，而leader对外必须永远保存最新的状态机（state machine）。
+![](https://github.com/wuxingdexian/distributed_notes/blob/master/raft/state-machine.png)
 
 ## 3. raft consensus algorithm
+### 3.1. 模型-角色
+* raft抽象了三个角色：leader、follower、candidate，三个角色的状态转换如下。
+![三个角色](https://github.com/wuxingdexian/distributed_notes/blob/master/raft/roles.png)
+* raft和paxos算法都是基于西方的明主选举制度。
+### 3.2.2 模型-任期（term）
+
 
