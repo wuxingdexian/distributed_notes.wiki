@@ -20,4 +20,4 @@
 可以理解每个leader有一个任期term。
 ![term](https://github.com/wuxingdexian/distributed_notes/blob/master/raft/term.png)
 
-* 现在状态机和逻辑时钟（角色+任期）都具备了，下面就看如何正确的进行选举了。
+__现在状态机和逻辑时钟（角色+任期）都具备了，下面就看如何正确的进行选举了。
