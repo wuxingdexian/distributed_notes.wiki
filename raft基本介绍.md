@@ -15,7 +15,7 @@
 ![三个角色](https://github.com/wuxingdexian/distributed_notes/blob/master/raft/roles.png)
 * raft和paxos算法模型都是从西方民主政治选举制度抽象而来，假如发明人是一个中国人，一致性算法是否会以专制的政治制度为蓝本？有意思的是，论文5.2章节提到了选择leader选举算法时的另一个考虑“等级制度ranking system”，不过最终还是选择了随机化的方法。
 
-### 3.2.2 逻辑时钟（任期，term）
+### 3.2 逻辑时钟（任期，term）
 * 时间天然具有全序关系，但直接基于时间控制不合适，raft将时间进行切分成段，按时间先后逐次编号，得到逻辑时钟。
 可以理解每个leader有一个任期term。
 ![term](https://github.com/wuxingdexian/distributed_notes/blob/master/raft/term.png)
